@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="main">
+
+    <audio id="audioclick" src="аудіо/selecting-the-desired-action.mp3"></audio>
+    <audio id="audioonigiri" src="аудіо/Voicy_Eating 2 (mp3cut (mp3cut.net).mp3"></audio>
+    <audio id="audiopelmeni" src="аудіо/Voicy_Minecraft Eating  (mp3cut.net).mp3"></audio>
+    <audio id="audiosleep1" src="аудіо/Voicy_mimimimi sleeping (mp3cut.net) (1).mp3"></audio>
+    <audio id="audiosleep2" src="аудіо/Voicy_I slept so well.mp3"></audio>
+    <audio id="audiokartu" src="аудіо/hehe-te-nandayo-genshin-impact-paimon (mp3cut.net).mp3"></audio>
+    <audio id="audioskruna" src="аудіо/yoimiya_guruu.mp3"></audio>
+
+        <h1>TAMAGOCHI</h1>
+        <p id="rez"> Кліки: 0</p> 
+    
+        <img class="locked"
+            id="photo"
+            src="images/БАЗА ПАЙМОН.png"
+            onclick="clicker()">
+
+        <p id="food"> Їжа: 0%</p> 
+        <p id="sleep"> Сон: 0%</p> 
+        <p id="happy"> Розваги: 0%</p>   
+        
+        <table class="my_table">
+
+            <tr>
+                <td><img class="locked" id="onigiri" src="images/онігірі.png" onclick="eate1()">
+                <p class="price">$10/+5% food</p></td>
+                <td><img class="locked" id="kartu" src="images/карти.png" onclick="play1()">
+                <p class="price">$10/+5% happy</p></td>
+                <td><img class="locked" id="podyshka" src="images/подушка.png" onclick="sleep1()">
+                <p class="price">$10/+5% sleep</p></td>
+            </tr>
+
+            <tr>
+                 <td><img class="locked" id="pelmeni" src="images/пельмені.png" onclick="eate2()">
+                <p class="price">$15/+25% food</p></td>
+                <td><img class="locked" id="skruna" src="images/скриня.png" onclick="play2()">
+                <p class="price">$15/+25% happy</p></td>
+                <td><img class="locked" id="lighko" src="images/ліжко.png" onclick="sleep2()">
+                <p class="price">$15/+25% sleep</p></td>
+               
+            </tr>
+
+        </table>
+        
+       
+
+
+        <button id="start-btn" onclick="startGame()">START GAME</button>
+        
+    
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

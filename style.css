@@ -1,0 +1,82 @@
+body {
+    background-color: #fff4df;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main {
+    background: #ffffff;
+    width: 450px;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+h1 { 
+  color: #f2b9b9; 
+  margin-bottom: 10px; 
+}
+#photo:active { 
+  transform: scale(0.95); 
+}
+#photo { 
+  width: 300px; 
+  border: 7px solid #f2b9b9;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 15px 0;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+#start-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    background: #549dd5;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.my_table {
+    margin: 20px auto; 
+    border-spacing: 15px; 
+}
+
+.my_table img {
+    width: 80px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.my_table img:active {
+    transform: scale(0.9); 
+}
+
+.locked {
+    opacity: 0,5;
+    filter: grayscale(1);
+    pointer-events: none;
+}
+
+.price {
+font-size: 14px;
+font-weight: bold;
+color:#041a32;
+margin-top: 5px;
+background :#f2b9b9;
+border-radius: 10px;
+padding: 2px 5px;
+
+}
+
+.locked + .price {
+    opacity: 0,5;
+    filter: grayscale(1);
+}
+
+
+
